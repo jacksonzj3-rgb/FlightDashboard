@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-df = pd.read_csv("data/flights_clean.csv")
+df = pd.read_csv("Data/flights_clean.csv")
 
 st.title("Virginia/DC Flight Dashboard")
 st.write("Group 9 - Ethan, Zion, Yusuf, Felipe")
